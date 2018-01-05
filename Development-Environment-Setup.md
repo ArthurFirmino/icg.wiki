@@ -21,7 +21,6 @@ Finally we use homebrew to install all dependencies (execute these one by one in
 brew install cmake
 brew install eigen
 brew install pkgconfig
-brew install libpng
 ```
 
 When we start working on OpenGL you will also need these (not necessary for ray tracing):
