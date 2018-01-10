@@ -13,6 +13,12 @@ Technologies covered in this lab will include:
 ## Helloworld in C++
 First, we will create a CMake to automatically generate a Makefile for Unix (Mac, Linux) or a Visual Studio solution for Windows. CMake is a cross-platform tool to for compiling your source code on different operating systems.
 
+Before creating a new project in Qt Creator, verify that CMake is properly configured:
+- Go to Preferences, Build & Run, and select the CMake tab
+- If CMake was not automatically detected, then click Add
+- Name it CMake, with the path being the path to CMake 
+- ^(this is usually /usr/local/bin/cmake on OSX, but you can run "type -a cmake" to confirm)
+
 For Qt Creator, Go to File > New File or Project > Non-Qt Project > Plain C++ Project (CMake Build), and press "Choose..." to set up your new CMake project. Edit the CMakeLists.txt file to make it looks like the following:
 
 ```cmake
