@@ -18,6 +18,7 @@ Before creating a new project in Qt Creator, verify that CMake is properly confi
 - If CMake was not automatically detected, then click Add
 - Name it CMake, with the path being the path to CMake 
 - ^(this is usually /usr/local/bin/cmake on OSX, but you can run "type -a cmake" to confirm)
+- Then after clicking OK, restart QT Creator
 
 For Qt Creator, Go to File > New File or Project > Non-Qt Project > Plain C++ Project (CMake Build), and press "Choose..." to set up your new CMake project. Edit the CMakeLists.txt file to make it looks like the following:
 
