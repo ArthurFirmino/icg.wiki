@@ -3,9 +3,11 @@
 ## Windows
 
  - Install [CMake](https://cmake.org/download/): needed to build your code.
- - Install [Visual Studio Community](https://www.visualstudio.com/downloads/): comes with the MSVC compiler (see notes at bottom). During the install, select only "Microsoft Foundation Classes for C++". This will save you some space in your drive, and we really don't need the rest of the stuff that comes bundled with it.
- - Install [Qt Creator](https://download.qt.io/archive/qt/5.8/5.8.0/): IDE for C++ and GLSL.
+ - Install [Visual Studio Community 2015](https://www.visualstudio.com/downloads/): comes with the MSVC compiler (see notes at bottom). During the install, select only "Microsoft Foundation Classes for C++". This will save you some space in your drive, and we really don't need the rest of the stuff that comes bundled with it.
+ - Install [Qt Creator (msvc2015_64 non-winrt version)](https://download.qt.io/archive/qt/5.8/5.8.0/): IDE for C++ and GLSL.
  - Install [Git](https://git-scm.com/downloads): version control.
+
+You will have to follow a few [additional steps](https://github.com/ArthurFirmino/icg/wiki/Development-Environment-Troubleshooting) to properly set up QT Creator.
 
 ## Mac
 
