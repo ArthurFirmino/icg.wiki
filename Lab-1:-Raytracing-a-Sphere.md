@@ -10,7 +10,7 @@ In this lab, you will learn how to implement a very simple ray tracer that does 
 
 If you haven't done so, please clone icg into some folder. For this example, it will be cloned into the Desktop (~/Deskop). We can do this by opening a terminal and entering the following (alternatively, you can download the source code zip archive to the Desktop and extract it):
 
-`~: git clone https://github.com/arthurfirmino/icg.git ~/Desktop/icg`
+`~: git clone --recursive https://github.com/arthurfirmino/icg.git ~/Desktop/icg`
 
 Once it is cloned (or unzipped) do one of the following:
 
