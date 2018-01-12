@@ -10,6 +10,7 @@ These solutions assume you have installed all the necessary requirements.
 - If CMake was not automatically detected, then click Add
 - Name it CMake, with the path being the path to CMake 
  ^(this is usually /usr/local/bin/cmake on OSX, but you can run "type -a cmake" to confirm)
+- Restart Qt Creator
 ```
 
 - "No CMAKE_C_COMPILER can be found"
@@ -21,3 +22,18 @@ These solutions assume you have installed all the necessary requirements.
 ```
 
 ## Windows
+
+- Before opening or creating a new project follow these steps:
+```
+- Open Qt Creator, under Tools click Options...
+- Click "Build & Run" and go to the Kits tab
+- Select the auto-detected configuration and click clone
+- Select the clone configuration under Manual and click Make Default
+- Having the clone selected, perform the following changes:
+
+-- Set the C and C++ compiler to the (x86_amd64) options
+-- To the right of the CMake Generator option click Change...
+-- Set the Generator to "NMake Makefiles" (not "NMake Makefiles JOM")
+-- Set the extra generator to CodeBlocks
+
+- Click Apply and OK
