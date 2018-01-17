@@ -8,20 +8,24 @@ In this lab, you will learn how to implement a very simple ray tracer that does 
 
 ## Getting set up
 
+You may have to redo the first steps of Lab 0 if you didn't attend it / are using a different lab machine.
+
 If you haven't done so, please clone icg into some folder. For this example, it will be cloned into the Desktop (~/Deskop). We can do this by opening a terminal and entering the following (alternatively, you can download the source code zip archive to the Desktop and extract it):
 
-`~: git clone --recursive https://github.com/arthurfirmino/icg.git ~/Desktop/icg`
+`git clone --recursive https://github.com/arthurfirmino/icg.git ~/Desktop/icg`
 
 Once it is cloned (or unzipped) do one of the following:
 
 * In the same terminal, type:
 
 ```
-~: cd Desktop/icg
-~/Desktop/icg: open -a "Qt\ Creator.app" CMakeLists.txt
+cd Desktop/icg
+open -a "Qt\ Creator.app" CMakeLists.txt
 ```
 
 * or, open Qt Creator, and go to "File > Open File or Project..." and select `Desktop/icg/CMakeLists.txt`.
+
+The TA will be going through raytracing in the lab, and will not be following exactly the sections below (these are from previous years).
 
 ## Starter Code
 
