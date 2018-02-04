@@ -1,0 +1,1 @@
+### [Assignment 2 PDF](https://github.com/ArthurFirmino/icg/blob/master/assignments/csc305_201801_a2.pdf)
