@@ -1,4 +1,4 @@
-# Lab 6: Displacing a Grid in the Vertex Shader
+# Lab 8: Displacing a Grid in the Vertex Shader
 
 In this lab you will displace the vertices of a grid using values from a scalar function. This is useful for tasks such as generating procedural terrain.
 
